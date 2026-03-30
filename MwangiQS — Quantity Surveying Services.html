@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<!-- saved from url=(0056)file:///C:/Users/USER/Downloads/mwangiqs_1.html#services -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MwangiQS — Quantity Surveying Services</title>
+<link href="./MwangiQS — Quantity Surveying Services_files/css2" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --ink: #0f1a14;
+    --cream: #f5f0e8;
+    --gold: #c9a84c;
+    --gold-light: #f0d98a;
+    --forest: #1a3a28;
+    --forest-mid: #2d5c3f;
+    --forest-light: #4a8c60;
+    --mist: #e8ede9;
+    --white: #ffffff;
+    --text-muted: #6b7c70;
+    --serif: 'Playfair Display', Georgia, serif;
+    --sans: 'DM Sans', sans-serif;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: var(--sans);
+    background: var(--cream);
+    color: var(--ink);
+    overflow-x: hidden;
+  }
+
+  /* NAV */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    background: rgba(15,26,20,0.95);
+    backdrop-filter: blur(12px);
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 0 5%;
+    height: 64px;
+    border-bottom: 1px solid rgba(201,168,76,0.2);
+  }
+  .nav-logo {
+    font-family: var(--serif);
+    font-size: 20px;
+    color: var(--gold);
+    letter-spacing: 0.02em;
+    text-decoration: none;
+  }
+  .nav-logo span { color: var(--white); }
+  .nav-links { display: flex; gap: 32px; list-style: none; }
+  .nav-links a {
+    color: rgba(255,255,255,0.75);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 400;
+    letter-spacing: 0.03em;
+    transition: color 0.2s;
+  }
+  .nav-links a:hover { color: var(--gold); }
+  .nav-cta {
+    background: var(--gold);
+    color: var(--ink) !important;
+    padding: 8px 20px;
+    border-radius: 2px;
+    font-weight: 500 !important;
+    transition: background 0.2s !important;
+  }
+  .nav-cta:hover { background: var(--gold-light) !important; color: var(--ink) !important; }
+
+  /* HERO */
+  .hero {
+    min-height: 100vh;
+    background: var(--forest);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    padding: 120px 5% 80px;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute; inset: 0;
+    background: radial-gradient(ellipse 60% 80% at 70% 50%, rgba(201,168,76,0.08) 0%, transparent 70%);
+    pointer-events: none;
+  }
+  .hero-grid-lines {
+    position: absolute; inset: 0;
+    background-image: linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
+                      linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
+    background-size: 60px 60px;
+    pointer-events: none;
+  }
+  .hero-content { position: relative; z-index: 2; }
+  .hero-eyebrow {
+    display: inline-flex; align-items: center; gap: 10px;
+    font-size: 12px; letter-spacing: 0.15em; text-transform: uppercase;
+    color: var(--gold); font-weight: 500;
+    margin-bottom: 28px;
+  }
+  .hero-eyebrow::before {
+    content: '';
+    display: block; width: 32px; height: 1px;
+    background: var(--gold);
+  }
+  .hero h1 {
+    font-family: var(--serif);
+    font-size: clamp(40px, 5vw, 68px);
+    font-weight: 700;
+    color: var(--white);
+    line-height: 1.1;
+    margin-bottom: 24px;
+  }
+  .hero h1 em {
+    font-style: italic;
+    color: var(--gold);
+  }
+  .hero-desc {
+    font-size: 16px; line-height: 1.8;
+    color: rgba(255,255,255,0.65);
+    max-width: 480px;
+    margin-bottom: 48px;
+  }
+  .hero-actions { display: flex; gap: 16px; flex-wrap: wrap; }
+  .btn-primary {
+    background: var(--gold);
+    color: var(--ink);
+    padding: 14px 32px;
+    font-size: 14px; font-weight: 500;
+    border: none; border-radius: 2px;
+    cursor: pointer; text-decoration: none;
+    letter-spacing: 0.04em;
+    transition: background 0.2s, transform 0.15s;
+    display: inline-block;
+  }
+  .btn-primary:hover { background: var(--gold-light); transform: translateY(-1px); }
+  .btn-outline {
+    border: 1px solid rgba(255,255,255,0.3);
+    color: var(--white);
+    padding: 14px 32px;
+    font-size: 14px; font-weight: 400;
+    border-radius: 2px;
+    cursor: pointer; text-decoration: none;
+    letter-spacing: 0.04em;
+    transition: border-color 0.2s, background 0.2s;
+    display: inline-block;
+    background: transparent;
+  }
+  .btn-outline:hover { border-color: var(--gold); background: rgba(201,168,76,0.08); }
+
+  .hero-visual {
+    position: relative; z-index: 2;
+    display: flex; justify-content: center; align-items: center;
+  }
+  .hero-card {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(201,168,76,0.25);
+    border-radius: 4px;
+    padding: 40px;
+    max-width: 360px; width: 100%;
+  }
+  .hero-stat {
+    padding: 20px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+  }
+  .hero-stat:last-child { border-bottom: none; }
+  .hero-stat-num {
+    font-family: var(--serif);
+    font-size: 42px; font-weight: 600;
+    color: var(--gold);
+    line-height: 1;
+  }
+  .hero-stat-label {
+    font-size: 13px;
+    color: rgba(255,255,255,0.5);
+    margin-top: 4px;
+    letter-spacing: 0.05em;
+  }
+
+  /* STATS BAR */
+  .stats-bar {
+    background: var(--ink);
+    display: flex; justify-content: center;
+    padding: 32px 5%;
+    gap: 0;
+  }
+  .stat-item {
+    text-align: center;
+    padding: 0 48px;
+    border-right: 1px solid rgba(255,255,255,0.1);
+  }
+  .stat-item:last-child { border-right: none; }
+  .stat-num {
+    font-family: var(--serif);
+    font-size: 32px; font-weight: 600;
+    color: var(--gold);
+  }
+  .stat-lbl { font-size: 12px; color: rgba(255,255,255,0.45); letter-spacing: 0.06em; text-transform: uppercase; margin-top: 4px; }
+
+  /* SECTIONS */
+  section { padding: 100px 5%; }
+
+  .section-eyebrow {
+    font-size: 11px; letter-spacing: 0.15em; text-transform: uppercase;
+    color: var(--forest-light); font-weight: 500;
+    display: flex; align-items: center; gap: 10px;
+    margin-bottom: 16px;
+  }
+  .section-eyebrow::before { content: ''; width: 24px; height: 1px; background: var(--forest-light); }
+
+  .section-title {
+    font-family: var(--serif);
+    font-size: clamp(30px, 4vw, 48px);
+    font-weight: 600;
+    color: var(--forest);
+    line-height: 1.15;
+    margin-bottom: 16px;
+  }
+  .section-sub {
+    font-size: 15px; color: var(--text-muted);
+    line-height: 1.8; max-width: 560px;
+    margin-bottom: 56px;
+  }
+
+  /* SERVICES */
+  #services { background: var(--white); }
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2px;
+    background: var(--mist);
+    border: 2px solid var(--mist);
+  }
+  .service-card {
+    background: var(--white);
+    padding: 40px 36px;
+    transition: background 0.25s;
+    position: relative;
+    overflow: hidden;
+  }
+  .service-card:hover { background: var(--forest); }
+  .service-card:hover .service-icon { background: rgba(201,168,76,0.15); color: var(--gold); }
+  .service-card:hover .service-title { color: var(--white); }
+  .service-card:hover .service-desc { color: rgba(255,255,255,0.6); }
+  .service-card:hover .service-price { color: var(--gold); }
+  .service-card:hover .service-tag { background: rgba(201,168,76,0.15); color: var(--gold); }
+  .service-card:hover .service-cta { color: var(--gold); border-color: rgba(201,168,76,0.4); }
+
+  .service-icon {
+    width: 48px; height: 48px;
+    background: var(--mist);
+    border-radius: 2px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 22px;
+    margin-bottom: 24px;
+    transition: background 0.25s, color 0.25s;
+    color: var(--forest-light);
+  }
+  .service-title {
+    font-family: var(--serif);
+    font-size: 20px; font-weight: 600;
+    color: var(--forest);
+    margin-bottom: 12px;
+    transition: color 0.25s;
+  }
+  .service-desc {
+    font-size: 14px; line-height: 1.75;
+    color: var(--text-muted);
+    margin-bottom: 20px;
+    transition: color 0.25s;
+  }
+  .service-price {
+    font-family: var(--serif);
+    font-size: 28px; font-weight: 600;
+    color: var(--forest);
+    margin-bottom: 16px;
+    transition: color 0.25s;
+  }
+  .service-price span { font-size: 14px; font-weight: 300; font-family: var(--sans); }
+  .service-tag {
+    display: inline-block;
+    font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase;
+    background: var(--mist); color: var(--forest-light);
+    padding: 4px 10px; border-radius: 2px;
+    margin-bottom: 20px;
+    transition: background 0.25s, color 0.25s;
+  }
+  .service-cta {
+    display: inline-block;
+    font-size: 13px; font-weight: 500;
+    color: var(--forest-light);
+    border: 1px solid rgba(45,92,63,0.3);
+    padding: 10px 20px; border-radius: 2px;
+    text-decoration: none;
+    transition: color 0.25s, border-color 0.25s;
+    cursor: pointer;
+  }
+
+  /* ABOUT */
+  #about {
+    background: var(--cream);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+  }
+  .about-visual {
+    position: relative;
+  }
+  .about-img-frame {
+    background: var(--forest);
+    border-radius: 4px;
+    height: 420px;
+    display: flex; align-items: center; justify-content: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .about-img-frame::after {
+    content: '';
+    position: absolute; inset: 0;
+    background: radial-gradient(ellipse at 30% 40%, rgba(201,168,76,0.15), transparent 60%);
+  }
+  .about-initials {
+    font-family: var(--serif);
+    font-size: 96px; font-weight: 700;
+    color: rgba(201,168,76,0.2);
+    z-index: 1;
+  }
+  .about-badge {
+    position: absolute; bottom: -16px; right: -16px;
+    background: var(--gold);
+    color: var(--ink);
+    padding: 16px 20px;
+    border-radius: 2px;
+    z-index: 2;
+    text-align: center;
+  }
+  .about-badge-num { font-family: var(--serif); font-size: 28px; font-weight: 700; }
+  .about-badge-txt { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; }
+
+  .about-content {}
+  .about-bio {
+    font-size: 15px; line-height: 1.9;
+    color: var(--text-muted);
+    margin-bottom: 32px;
+  }
+  .skills-list {
+    display: flex; flex-wrap: wrap; gap: 8px;
+    margin-bottom: 36px;
+  }
+  .skill-tag {
+    font-size: 12px; letter-spacing: 0.05em;
+    border: 1px solid rgba(26,58,40,0.2);
+    color: var(--forest);
+    padding: 6px 14px; border-radius: 2px;
+    background: transparent;
+  }
+
+  /* CONTACT */
+  #contact { background: var(--forest); }
+  #contact .section-eyebrow { color: var(--gold-light); }
+  #contact .section-eyebrow::before { background: var(--gold-light); }
+  #contact .section-title { color: var(--white); }
+  #contact .section-sub { color: rgba(255,255,255,0.55); }
+
+  .contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: start;
+  }
+  .contact-info { display: flex; flex-direction: column; gap: 28px; }
+  .contact-item {
+    display: flex; gap: 16px; align-items: flex-start;
+  }
+  .contact-icon {
+    width: 44px; height: 44px; flex-shrink: 0;
+    background: rgba(201,168,76,0.12);
+    border: 1px solid rgba(201,168,76,0.2);
+    border-radius: 2px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 18px;
+  }
+  .contact-item-label { font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(255,255,255,0.35); margin-bottom: 4px; }
+  .contact-item-val { font-size: 15px; color: var(--white); }
+
+  .contact-form { display: flex; flex-direction: column; gap: 16px; }
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .form-group { display: flex; flex-direction: column; gap: 6px; }
+  .form-group label { font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: rgba(255,255,255,0.45); }
+  .form-group input,
+  .form-group select,
+  .form-group textarea {
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 2px;
+    padding: 12px 16px;
+    font-size: 14px; font-family: var(--sans);
+    color: var(--white);
+    outline: none;
+    transition: border-color 0.2s;
+    width: 100%;
+  }
+  .form-group input::placeholder,
+  .form-group textarea::placeholder { color: rgba(255,255,255,0.25); }
+  .form-group input:focus,
+  .form-group select:focus,
+  .form-group textarea:focus { border-color: rgba(201,168,76,0.5); }
+  .form-group select option { background: var(--forest); color: var(--white); }
+  .form-group textarea { resize: vertical; min-height: 120px; }
+  .form-submit {
+    background: var(--gold);
+    color: var(--ink);
+    border: none; border-radius: 2px;
+    padding: 14px 32px;
+    font-size: 14px; font-weight: 500; font-family: var(--sans);
+    cursor: pointer;
+    letter-spacing: 0.04em;
+    transition: background 0.2s, transform 0.15s;
+    align-self: flex-start;
+  }
+  .form-submit:hover { background: var(--gold-light); transform: translateY(-1px); }
+
+  /* FOOTER */
+  footer {
+    background: var(--ink);
+    padding: 32px 5%;
+    display: flex; justify-content: space-between; align-items: center;
+    flex-wrap: wrap; gap: 16px;
+  }
+  .footer-logo { font-family: var(--serif); font-size: 18px; color: var(--gold); }
+  .footer-copy { font-size: 13px; color: rgba(255,255,255,0.35); }
+
+  /* SUCCESS MSG */
+  .success-msg {
+    display: none;
+    background: rgba(74,140,96,0.15);
+    border: 1px solid rgba(74,140,96,0.3);
+    border-radius: 2px;
+    padding: 14px 20px;
+    color: #7dc99a;
+    font-size: 14px;
+  }
+
+  /* RESPONSIVE */
+  @media (max-width: 768px) {
+    .hero { grid-template-columns: 1fr; gap: 48px; text-align: center; padding-top: 100px; }
+    .hero-desc { margin: 0 auto 40px; }
+    .hero-actions { justify-content: center; }
+    .hero-visual { display: none; }
+    .stats-bar { flex-wrap: wrap; }
+    .stat-item { border-right: none; padding: 16px 24px; }
+    #about { grid-template-columns: 1fr; }
+    .contact-grid { grid-template-columns: 1fr; }
+    .form-row { grid-template-columns: 1fr; }
+    .nav-links { display: none; }
+  }
+
+  /* ANIMATIONS */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(24px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .hero-eyebrow { animation: fadeUp 0.6s ease both; }
+  .hero h1 { animation: fadeUp 0.6s 0.1s ease both; }
+  .hero-desc { animation: fadeUp 0.6s 0.2s ease both; }
+  .hero-actions { animation: fadeUp 0.6s 0.3s ease both; }
+  .hero-card { animation: fadeUp 0.6s 0.35s ease both; }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a class="nav-logo" href="file:///C:/Users/USER/Downloads/mwangiqs_1.html#"><span>Mwangi</span>QS</a>
+  <ul class="nav-links">
+    <li><a href="file:///C:/Users/USER/Downloads/mwangiqs_1.html#services">Services</a></li>
+    <li><a href="file:///C:/Users/USER/Downloads/mwangiqs_1.html#about">About</a></li>
+    <li><a href="file:///C:/Users/USER/Downloads/mwangiqs_1.html#contact">Contact</a></li>
+    <li><a href="file:///C:/Users/USER/Downloads/mwangiqs_1.html#contact" class="nav-cta">Get a Quote</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-grid-lines"></div>
+  <div class="hero-content">
+    <div class="hero-eyebrow">Professional Quantity Surveying</div>
+    <h1>Your Project,<br><em>Costed Right.</em></h1>
+    <p class="hero-desc">MwangiQS delivers accurate Bills of Quantities, cost estimates, and full project cost management — for developers, contractors, and homeowners across Kenya and beyond.</p>
+    <div class="hero-actions">
+      <a href="file:///C:/Users/USER/Downloads/mwangiqs_1.html#services" class="btn-primary">Browse Services</a>
+      <a href="file:///C:/Users/USER/Downloads/mwangiqs_1.html#contact" class="btn-outline">Request a Quote</a>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="hero-card">
+      <div class="hero-stat">
+        <div class="hero-stat-num">50+</div>
+        <div class="hero-stat-label">Projects completed</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-num">100%</div>
+        <div class="hero-stat-label">Client satisfaction</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-num">5★</div>
+        <div class="hero-stat-label">Average rating</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS BAR -->
+<div class="stats-bar">
+  <div class="stat-item">
+    <div class="stat-num">KES 2B+</div>
+    <div class="stat-lbl">Projects valued</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-num">24h</div>
+    <div class="stat-lbl">Response time</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-num">3+</div>
+    <div class="stat-lbl">Years experience</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-num">100%</div>
+    <div class="stat-lbl">On-time delivery</div>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="section-eyebrow">What I offer</div>
+  <h2 class="section-title">Skills You Can Buy,<br>Results You Can Trust</h2>
+  <p class="section-sub">Every service is delivered with precision, professional reports, and full transparency. Hover over a service to learn more.</p>
+  <div class="services-grid">
+
+    <div class="service-card">
+      <div class="service-icon">📐</div>
+      <div class="service-tag">Starter</div>
+      <h3 class="service-title">Preliminary Cost Estimate</h3>
+      <p class="service-desc">Get a fast, reliable budget estimate for your project before committing to full design. Ideal for early-stage planning and investor presentations.</p>
+      <div class="service-price">$30 <span>/ project</span></div>
+      <a class="service-cta" href="file:///C:/Users/USER/Downloads/mwangiqs_1.html#contact">Order this →</a>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">📋</div>
+      <div class="service-tag">Most Popular</div>
+      <h3 class="service-title">Bill of Quantities (BoQ)</h3>
+      <p class="service-desc">A fully itemised BoQ covering materials, labour, and equipment. Used for contractor tendering and project budgeting with complete accuracy.</p>
+      <div class="service-price">$80 <span>/ project</span></div>
+      <a class="service-cta" href="file:///C:/Users/USER/Downloads/mwangiqs_1.html#contact">Order this →</a>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">🏗️</div>
+      <div class="service-tag">Premium</div>
+      <h3 class="service-title">Full Project Cost Management</h3>
+      <p class="service-desc">End-to-end cost control: BoQ, cost monitoring, variation management, and final accounts. For developers and contractors who need a QS throughout the build.</p>
+      <div class="service-price">$500 <span>USDT / project</span></div>
+      <a class="service-cta" href="file:///C:/Users/USER/Downloads/mwangiqs_1.html#contact">Order this →</a>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">⚖️</div>
+      <div class="service-tag">Specialist</div>
+      <h3 class="service-title">Contract &amp; Tender Preparation</h3>
+      <p class="service-desc">Preparation of tender documents, evaluation of contractor bids, and contract administration advice. Protect your interests from day one.</p>
+      <div class="service-price">$120 <span>/ project</span></div>
+      <a class="service-cta" href="file:///C:/Users/USER/Downloads/mwangiqs_1.html#contact">Order this →</a>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">🔍</div>
+      <div class="service-tag">Advisory</div>
+      <h3 class="service-title">Valuation &amp; Variation Claims</h3>
+      <p class="service-desc">Assessment and valuation of contractor variation claims, interim payment certificates, and dispute resolution support.</p>
+      <div class="service-price">$60 <span>/ valuation</span></div>
+      <a class="service-cta" href="file:///C:/Users/USER/Downloads/mwangiqs_1.html#contact">Order this →</a>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">🏠</div>
+      <div class="service-tag">Homeowners</div>
+      <h3 class="service-title">Residential Project Estimate</h3>
+      <p class="service-desc">Tailored for homeowners planning extensions, renovations, or new builds. Understand exactly what your dream home will cost before you start.</p>
+      <div class="service-price">$45 <span>/ project</span></div>
+      <a class="service-cta" href="file:///C:/Users/USER/Downloads/mwangiqs_1.html#contact">Order this →</a>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">🖥️</div>
+      <div class="service-tag">Design</div>
+      <h3 class="service-title">CAD Design</h3>
+      <p class="service-desc">Professional CAD drawings for construction projects — floor plans, site layouts, and technical drawings delivered with precision and ready for use on site.</p>
+      <div class="service-price">$60 <span>/ drawing set</span></div>
+      <a class="service-cta" href="file:///C:/Users/USER/Downloads/mwangiqs_1.html#contact">Order this →</a>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">💡</div>
+      <div class="service-tag">Free / Community</div>
+      <h3 class="service-title">Project Brainstorming</h3>
+      <p class="service-desc">Open to communal project brainstorming sessions. If you have an idea for a construction or development project and need a QS mind in the room, let's talk — no cost to get the conversation started.</p>
+      <div class="service-price">Free <span>/ session</span></div>
+      <a class="service-cta" href="file:///C:/Users/USER/Downloads/mwangiqs_1.html#contact">Book a session →</a>
+    </div>
+
+<section id="about">
+  <div class="about-visual">
+    <div class="about-img-frame">
+      <div class="about-initials">CM</div>
+      <div class="about-badge">
+        <div class="about-badge-num">QS</div>
+        <div class="about-badge-txt">Certified Pro</div>
+      </div>
+    </div>
+  </div>
+  <div class="about-content">
+    <div class="section-eyebrow">About MwangiQS</div>
+    <h2 class="section-title">Collins Mwangi,<br>Quantity Surveyor</h2>
+    <p class="about-bio">I am a professional Quantity Surveyor based in Mombasa, Kenya, and a graduate of the <strong>Technical University of Mombasa</strong>. I am passionate about helping property developers, contractors, and homeowners understand and control their construction costs. With hands-on experience across residential, commercial, and infrastructure projects, I bring accuracy, transparency, and professionalism to every engagement.</p>
+    <p class="about-bio">Whether you are planning a small home renovation or managing a large commercial development, I provide the financial clarity your project deserves — from first estimate to final account.</p>
+    <div class="skills-list">
+      <span class="skill-tag">CAD Design</span>
+      <span class="skill-tag">Bills of Quantities</span>
+      <span class="skill-tag">Cost Planning</span>
+      <span class="skill-tag">Tender Management</span>
+      <span class="skill-tag">Valuation</span>
+      <span class="skill-tag">Contract Administration</span>
+      <span class="skill-tag">Cost Reporting</span>
+      <span class="skill-tag">NEC Contracts</span>
+      <span class="skill-tag">FIDIC</span>
+    </div>
+    <a href="file:///C:/Users/USER/Downloads/mwangiqs_1.html#contact" class="btn-primary">Work with me</a>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-eyebrow">Get in touch</div>
+  <h2 class="section-title">Start Your Project Today</h2>
+  <p class="section-sub">Tell me about your project and I will get back to you within 24 hours with a clear proposal and timeline.</p>
+  <div class="contact-grid">
+    <div class="contact-info">
+      <div class="contact-item">
+        <div class="contact-icon">📧</div>
+        <div>
+          <div class="contact-item-label">Email</div>
+          <div class="contact-item-val">wwwcollinsmwangi@gmail.com</div>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">📱</div>
+        <div>
+          <div class="contact-item-label">WhatsApp / Phone</div>
+          <div class="contact-item-val">+254 769 505 256</div>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">📍</div>
+        <div>
+          <div class="contact-item-label">Location</div>
+          <div class="contact-item-val">Mombasa, Kenya (Remote worldwide)</div>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">🕐</div>
+        <div>
+          <div class="contact-item-label">Response time</div>
+          <div class="contact-item-val">Within 24 hours</div>
+        </div>
+      </div>
+    </div>
+
+    <form class="contact-form" onsubmit="handleSubmit(event)">
+      <div class="form-row">
+        <div class="form-group">
+          <label>Your name</label>
+          <input type="text" placeholder="John Kamau" required="">
+        </div>
+        <div class="form-group">
+          <label>Email address</label>
+          <input type="email" placeholder="john@email.com" required="">
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Service needed</label>
+        <select required="">
+          <option value="" disabled="" selected="">Select a service...</option>
+          <option>Preliminary Cost Estimate — $30</option>
+          <option>Bill of Quantities (BoQ) — $80</option>
+          <option>Full Project Cost Management — $500 USDT</option>
+          <option>Contract &amp; Tender Preparation — $120</option>
+          <option>Valuation &amp; Variation Claims — $60</option>
+          <option>Residential Project Estimate — $45</option>
+          <option>CAD Design — $60</option>
+          <option>Project Brainstorming — Free</option>
+          <option>Other / Not sure</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Project description</label>
+        <textarea placeholder="Tell me about your project — type, size, location, and timeline..."></textarea>
+      </div>
+      <button type="submit" class="form-submit">Send Request →</button>
+      <div class="success-msg" id="successMsg">✓ Message sent! Collins will reply within 24 hours.</div>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">MwangiQS</div>
+  <div class="footer-copy">© 2026 MwangiQS — Collins Mwangi. All rights reserved.</div>
+</footer>
+
+<script data-cfasync="false" src="file:///C:/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+  function handleSubmit(e) {
+    e.preventDefault();
+    const msg = document.getElementById('successMsg');
+    msg.style.display = 'block';
+    e.target.reset();
+    setTimeout(() => { msg.style.display = 'none'; }, 5000);
+  }
+
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.ad</script></div></section></body></html>
